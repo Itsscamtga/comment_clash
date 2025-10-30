@@ -1,0 +1,53 @@
+name: comment-clash
+version: 1.0.0
+description: >-
+  Epic comment battles for Reddit communities - engage users with competitive
+  commenting, AI judging, and karma rewards
+author: Comment Clash Team
+permissions:
+  - read
+  - write
+  - moderate
+settings:
+  - name: gameEnabled
+    type: boolean
+    default: true
+    description: Enable Comment Clash games in this subreddit
+  - name: maxParticipants
+    type: number
+    default: 20
+    min: 3
+    max: 100
+    description: Maximum players per game session
+  - name: commentTimeLimit
+    type: number
+    default: 300
+    min: 60
+    max: 900
+    description: Comment submission time limit (seconds)
+  - name: votingTimeLimit
+    type: number
+    default: 180
+    min: 30
+    max: 600
+    description: Voting phase time limit (seconds)
+  - name: chaosMode
+    type: boolean
+    default: true
+    description: Enable chaos events and comment powers
+  - name: aiJudging
+    type: boolean
+    default: true
+    description: Enable Kiro AI judge for comment analysis
+  - name: karmaRewards
+    type: boolean
+    default: true
+    description: Enable karma rewards for participation
+category: Games & Entertainment
+tags:
+  - games
+  - community
+  - engagement
+  - competition
+  - ai
+minApiVersion: 1.0.0

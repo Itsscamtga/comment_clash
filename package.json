@@ -1,0 +1,40 @@
+{
+  "name": "comment-clash",
+  "version": "1.0.0",
+  "description": "Epic comment battles for Reddit communities - engage users with competitive commenting, AI judging, and karma rewards",
+  "main": "src/main.ts",
+  "scripts": {
+    "build": "tsc || devvit build",
+    "dev": "ts-node server.ts || devvit dev",
+    "start": "node server.js",
+    "upload": "devvit upload",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "deploy:devvit": "node deploy.js devvit",
+    "deploy:docker": "node deploy.js docker",
+    "deploy:web": "node deploy.js web",
+    "deploy:heroku": "node deploy.js heroku",
+    "deploy:local": "node deploy.js local"
+  },
+  "devDependencies": {
+    "@devvit/kit": "^0.10.0",
+    "@types/jest": "^29.0.0",
+    "@types/node": "^20.0.0",
+    "jest": "^29.0.0",
+    "ts-jest": "^29.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@devvit/public-api": "0.12.1",
+    "dotenv": "^17.2.3",
+    "snoowrap": "^1.23.0",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "socket.io": "^4.7.2",
+    "ioredis": "^5.3.2",
+    "ts-node": "^10.9.1"
+  },
+  "type": "module",
+  "private": true,
+  "license": "BSD-3-Clause"
+}
